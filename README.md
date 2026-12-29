@@ -2,6 +2,8 @@
 
 Bosque otoñal nocturno ASCII en **C puro** con **TrueColor (24-bit)** y paleta **Gruvbox Material** (`#282828`), sin dependencias externas ni flags.
 
+![gforest](assets/preview.png)
+
 ## Qué incluye
 
 - Árboles otoñales meciendo suavemente y hojas cayendo en tonos `green`, `yellow`, `orange`, `red` y `aqua`.
