@@ -1,0 +1,5 @@
+/gforest
+*.o
+*.out
+compile_commands.json
+.DS_Store
